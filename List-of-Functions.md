@@ -1,4 +1,4 @@
-['AsianNLP'
+'AsianNLP'
 
 'AutoTermSelector'
 
@@ -242,4 +242,4 @@
 
 'word_similarity_explorer'
 
-'word_similarity_explorer_gensim']
+'word_similarity_explorer_gensim'
